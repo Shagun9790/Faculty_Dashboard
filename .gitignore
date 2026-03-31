@@ -1,0 +1,19 @@
+# Python / Django
+backend/db.sqlite3
+backend/media/
+backend/content/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/.env*
+
+# Node / React
+eduverse-frontend/node_modules/
+eduverse-frontend/build/
+eduverse-frontend/.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.log
+
